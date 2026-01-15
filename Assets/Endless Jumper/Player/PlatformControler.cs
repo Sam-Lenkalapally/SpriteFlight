@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
-
+using TMPro;
 
 /* Class: PlatformControler
  * Original Author: Zev S.
@@ -27,7 +27,8 @@ public class PlatformControler : MonoBehaviour
     float xDir;
 
     [Space]
-
+    [SerializeField] string Health_Prefix;
+    [SerializeField] TextMeshProUGUI Health_Display;
     [Header("Motion - Vertical")]
     [Tooltip("Force applied to character when jumping")]
     [SerializeField] float JumpForce; //Currently unused
@@ -36,7 +37,7 @@ public class PlatformControler : MonoBehaviour
     [SerializeField] ParticleSystem VFX_Jump;
     [SerializeField] ParticleSystem VFX_Land;
     public static Action<Vector3> OnLand;
-
+    
     GroundDetector gd;
     Rigidbody2D rb;
 
@@ -124,6 +125,8 @@ public class PlatformControler : MonoBehaviour
         if (collision.gameObject.CompareTag("Hazard"))
         {
             health -= 1;
+            Health_Display.text = Health_Prefix + health;
+            rb.AddForce(Vector2.up * 20f, ForceMode2D.Impulse);
             if (health == 0)
             {
                 J_GameManager.GameOver();

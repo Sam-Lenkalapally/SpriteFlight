@@ -53,7 +53,7 @@ public class J_GameManager : MonoBehaviour
 
     [Tooltip("Object refrence for Lose LoseCanvas")]
     //Should be changed from "RectTransform" to your LoseCanvas Script
-    public RectTransform LoseCanvas;
+    public LoseSceen LoseCanvas;
 
     [Tooltip("Object refrence for Win LoseCanvas")]
     public WinCanvas WinCanvas;
@@ -107,8 +107,9 @@ public class J_GameManager : MonoBehaviour
     public static void Lose()
     {
         OnLose?.Invoke();
-        
-        throw new NotImplementedException("Loss condition not implmeneted. Loss code should go here.");
+
+        instance.LoseCanvas.gameObject.SetActive(true);
+        instance.LoseCanvas.SetText(HighScore, Score);
     }
 
     /// <summary>

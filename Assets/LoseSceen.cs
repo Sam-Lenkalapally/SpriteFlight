@@ -22,8 +22,12 @@ public class LoseSceen : MainMenu
     }
 
     // Update is called once per frame
-    void Update()
+     public void Menu()
     {
-        
+        MakeCODA("Are you sure you want to return to the main menu?", () => LoadScene("MainMenu"));
     }
+
+
+
 }
+
