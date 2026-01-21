@@ -6,6 +6,19 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Settings/Scenes/2D URP Scene Template.unity
-    guid: 2cda990e2423bbf4892e6590ba056729
+    path: Assets/Scenes/Main Menu.unity
+    guid: 02df04da2e2e33f4c860d8910f47ef4a
+  - enabled: 1
+    path: Assets/Endless Jumper/Endless Jumper.unity
+    guid: ea86e983ee35d3b4d9493f4ffe917ae7
+  - enabled: 1
+    path: Assets/Flight.unity
+    guid: a2ef9e0be676a99478a65c5efeddfbf5
+  - enabled: 1
+    path: Assets/Scenes/Cage.unity
+    guid: aaf9609c7b060274a9b2bbc9bcb8ac62
+  - enabled: 1
+    path: Assets/Scenes/Credits.unity
+    guid: 1b168b88e349fde4baa592376c551577
   m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0

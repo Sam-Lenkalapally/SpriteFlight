@@ -43,6 +43,7 @@ public class J_GameManager : MonoBehaviour
     /// <summary>
     /// Current score of run
     /// </summary>
+    /// 
     public static int Score
     {
         get { return instance._score; }
@@ -107,7 +108,7 @@ public class J_GameManager : MonoBehaviour
     public static void Lose()
     {
         OnLose?.Invoke();
-
+        ///show player that they lose
         instance.LoseCanvas.gameObject.SetActive(true);
         instance.LoseCanvas.SetText(HighScore, Score);
     }

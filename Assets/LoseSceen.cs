@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using TMPro;
+//variables:
 public class LoseSceen : MainMenu
 {
     [Tooltip("Prefex text to be displayed before previous record")]
@@ -14,7 +15,7 @@ public class LoseSceen : MainMenu
     [SerializeField] string Score_Prefix;
     [Tooltip("Refrence to text display for new record")]
     [SerializeField] TextMeshProUGUI Score_Display;
-
+    //displaying the texts for scores
     public void SetText(int HighScore, int Score)
     {
         HighScore_Display.text = HighScore_Prefix + HighScore;
